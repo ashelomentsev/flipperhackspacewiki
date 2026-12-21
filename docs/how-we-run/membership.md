@@ -18,8 +18,8 @@ Technologies Ltd before quoting them.
 | | Member | Resident |
 | --- | --- | --- |
 | **Per month** | £95 | £340 |
-| Door access | 24/7 | 24/7 |
-| Locker | Yes | Yes, plus shelf storage |
+| Door access | During Flipper working hours 9 AM to 9 PM during weekdays | 9 AM to 9 PM |
+| Locker | No | No |
 | Machines | Everything on the [register](../tools/index.md) | Same |
 | [Bench sessions](../events/bench-sessions.md) | All six, plus one guest | Same |
 | Own bench | No — clear it when you leave | Yes, left as you left it |
@@ -51,17 +51,6 @@ Membership is not only a payment. By holding a card you are agreeing to:
 - **Label work in progress.** Unlabelled things on a shared bench get moved to the shelf, and the
   shelf gets cleared monthly.
 - **Residents' benches** are theirs for the term of the tier, not indefinitely.
-
-## Leaving
-
-:::info[Needs a real answer]
-Notice period, whether it is pro-rated, how a locker is cleared and how long the space holds
-anything left behind. Needs settling by Flipper Technologies Ltd, and it should be answered
-before anyone's first payment rather than at their last.
-:::
-
-What is clear: clear your locker and your bench, return your card, and anything left after a
-reasonable period is disposed of.
 
 ## Withdrawal
 
