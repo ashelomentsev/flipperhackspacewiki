@@ -42,7 +42,7 @@ Membership is not only a payment. By holding a card you are agreeing to:
 
 ## Your stuff
 
-- **A locker is the allowance** at Member tier. If it does not fit, it goes home.
+- **Take your stuff with you**. We don't have lockers.
 - **The space is not insured for your equipment.** Bring your own scope if you like; it is yours
   to lose. Consider your own contents cover.
 - **Label work in progress.** Unlabelled things on a shared bench get moved to the shelf, and the
