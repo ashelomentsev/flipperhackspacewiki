@@ -15,9 +15,9 @@ Prices mirror the landing page, where they are marked placeholder. Confirm with 
 Technologies Ltd before quoting them.
 :::
 
-| | Member | Resident |
+| | Hot Desk | Fixed Desk |
 | --- | --- | --- |
-| **Per month** | £95 | £340 |
+| **Per month** | £120 | N/A |
 | Door access | During Flipper working hours 9 AM to 9 PM during weekdays | 9 AM to 9 PM |
 | Locker | No | No |
 | Machines | Everything on the [register](../tools/index.md) | Same |
