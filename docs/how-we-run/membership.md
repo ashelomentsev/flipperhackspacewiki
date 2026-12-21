@@ -21,13 +21,11 @@ Technologies Ltd before quoting them.
 | Door access | During Flipper working hours 9 AM to 9 PM during weekdays | 9 AM to 9 PM |
 | Locker | No | No |
 | Machines | Everything on the [register](../tools/index.md) | Same |
-| [Bench sessions](../events/bench-sessions.md) | All six, plus one guest | Same |
+| [Bench sessions](../events/bench-sessions.md) | Any available | Same |
 | Own bench | No — clear it when you leave | Yes, left as you left it |
 | Business address | No | Yes |
 
 **No day passes.** Not now, not later.
-
-Founding memberships are capped; the landing page carries the live count.
 
 ## What membership obliges you to
 
@@ -35,13 +33,12 @@ Membership is not only a payment. By holding a card you are agreeing to:
 
 1. **The [house rules](../start-here/house-rules.md)**, and the three that get a membership
    reviewed on first offence.
-2. **No machine without its [induction](../safety/induction-matrix.md).**
-3. **The [code of conduct](./code-of-conduct.md).**
-4. **[Responsible use](../flipper/responsible-use.md)** — the RF, NFC and access-control policy.
-5. **Reporting incidents and near misses**, including the ones that were your fault. See
+2. **The [code of conduct](./code-of-conduct.md).**
+3. **[Responsible use](../flipper/responsible-use.md)** — the RF, NFC and access-control policy.
+4. **Reporting incidents and near misses**, including the ones that were your fault. See
    [Incidents & first aid](../safety/incidents-and-first-aid.md).
-6. **Your card being yours alone.** See [How to get in](../start-here/how-to-get-in.md).
-7. **Your guests' behaviour**, for as long as they are in the building.
+5. **Your card being yours alone.** See [How to get in](../start-here/how-to-get-in.md).
+6. **Your guests' behaviour**, for as long as they are in the building.
 
 ## Your stuff
 
